@@ -1,0 +1,1 @@
+This is my project done in prios. The purpose of the project is to learn more about html and JavaScript. I used fetched API to connect data with html. I added search feature and hover feature and changed some css options.
