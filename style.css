@@ -96,3 +96,13 @@ body {
 .cardIsClickable {
   cursor: pointer;
 }
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Fine farger og god kontrast på siden. */
+
+.container {
+    width: 100%;
+}
